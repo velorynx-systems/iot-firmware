@@ -1,0 +1,3 @@
+Firmware Version: v2.1
+Device authentication enabled
+Temporary admin password: Velorynx@2025
